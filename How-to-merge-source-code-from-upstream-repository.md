@@ -7,3 +7,7 @@ git checkout master
 git merge upstream/master
 git push origin master
 ```
+
+Please make sure you configured your SSH setting for Github, otherwise you will fail to push your repository.
+
+You can see how to add your ssh key in Github [here](https://docs.github.com/en/enterprise/2.15/user/articles/adding-a-new-ssh-key-to-your-github-account).
